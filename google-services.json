@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "673139227948",
+    "project_id": "women-e253b",
+    "storage_bucket": "women-e253b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673139227948:android:1824f5bd4ae732f12b4089",
+        "android_client_info": {
+          "package_name": "com.nihal.womensafety"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDK5H7teUf4VxAbMP2Tl2RbQBe_thwH5U0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
